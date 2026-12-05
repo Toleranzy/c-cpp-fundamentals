@@ -9,7 +9,7 @@ int main(void){
             return 1;
         }
         if(password!=1234){
-            print("wrong password!\n");
+            printf("wrong password!\n");
         }
     }while(password!=1234);
     printf("Access granted!\n");
